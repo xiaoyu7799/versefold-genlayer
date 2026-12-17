@@ -1,0 +1,69 @@
+{
+  "network": {
+    "chainId": 61999,
+    "rpc": "https://studio.genlayer.com/api",
+    "sdk": "genlayer-js@2.2.0"
+  },
+  "startedAt": "2026-12-17T15:25:43.261Z",
+  "operations": {},
+  "snapshots": {},
+  "funding": [
+    {
+      "address": "0xC926b52fCD7237daf6c32bA05B19DFD91720B15f",
+      "method": "sim_fundAccount",
+      "requestedWei": "1000000000000000000",
+      "beforeWei": "0",
+      "afterWei": "1000000000000000000",
+      "result": "0x656746a7cf2c4e7c23087fdfa2a1da22bbed9ee3b3001516db0dc55dcdce90cc"
+    }
+  ],
+  "complete": true,
+  "actors": [
+    "0xC926b52fCD7237daf6c32bA05B19DFD91720B15f"
+  ],
+  "deployment": {
+    "hash": "0xdefe1bed36a434a2434d5953739f526cc454f9590d8e8cc15c14a064dddc347a",
+    "receipt": {
+      "hash": "0xdefe1bed36a434a2434d5953739f526cc454f9590d8e8cc15c14a064dddc347a",
+      "from_address": "0xC926b52fCD7237daf6c32bA05B19DFD91720B15f",
+      "to_address": "0x535d88248108040F5Cc8eF83C40A6EDE1aBEfA2B",
+      "status": 7,
+      "statusName": "FINALIZED",
+      "txExecutionResultName": "FINISHED_WITH_RETURN",
+      "created_at": "2026-12-17T15:25:44.322059+00:00",
+      "consensus_data": {
+        "votes": {
+          "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+          "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+          "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+          "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+          "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+        },
+        "leader_receipt": [
+          {
+            "execution_result": "SUCCESS",
+            "vote": null,
+            "mode": "leader",
+            "result": {
+              "status": "return",
+              "readable": "null"
+            }
+          },
+          {
+            "execution_result": "SUCCESS",
+            "vote": "agree",
+            "mode": "validator",
+            "result": {
+              "status": "return",
+              "readable": "null"
+            }
+          }
+        ]
+      },
+      "call": "{}"
+    }
+  },
+  "sourceSha256": "753ece49187f67cb449d1944edf22328f34eea55feeeb8dc2d761992e31765cf",
+  "sourcePath": "contracts/versefold.py",
+  "address": "0x535d88248108040F5Cc8eF83C40A6EDE1aBEfA2B"
+}

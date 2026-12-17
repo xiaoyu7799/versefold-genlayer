@@ -1,0 +1,259 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #eee9dd;
+  color: #332e26;
+  margin: auto;
+  width: min(1140px, 90%);
+  font:
+    17px Georgia,
+    serif;
+  --red: #b23921;
+}
+header,
+footer {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+  padding: 20px 0;
+  border-bottom: 1px solid #b3a992;
+}
+header b {
+  font: italic bold 28px Georgia;
+  margin-right: auto;
+  letter-spacing: -1.5px;
+}
+a,
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button,
+a {
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+  text-decoration: none;
+  padding: 6px;
+}
+button:hover:not(:disabled),
+a:hover,
+i {
+  color: var(--red);
+}
+header button,
+header a,
+footer,
+#source,
+#hint,
+#next,
+#status,
+dialog {
+  font:
+    14px/1.5 Arial,
+    sans-serif;
+}
+#wallet,
+#send,
+dialog button {
+  border: 1px solid;
+  border-radius: 40px;
+  padding: 10px 18px;
+}
+main {
+  display: grid;
+  grid-template-columns: 1.46fr 1fr;
+  gap: 5%;
+  padding: 48px 0;
+  align-items: start;
+}
+section {
+  position: relative;
+}
+img {
+  position: absolute;
+  right: 0;
+  top: 4%;
+  width: 32%;
+  filter: drop-shadow(4px 15px 7px #76312024);
+  transition: 0.5s;
+}
+section:hover img {
+  transform: rotate(-7deg) translateY(-8px);
+}
+small {
+  font: 11px monospace;
+  letter-spacing: 1px;
+}
+h1 {
+  font: normal clamp(54px, 6.5vw, 94px)/0.88 Georgia;
+  letter-spacing: -0.074em;
+  margin: 22px 0;
+}
+#num {
+  width: 64px;
+  border: 0;
+  background: none;
+  border-bottom: 1px solid;
+}
+#load,
+#recent {
+  color: var(--red);
+}
+#hint {
+  color: #645b4f;
+}
+#rows > div {
+  border-bottom: 1px solid #d6cebc;
+  padding: 3px 0;
+}
+#rows > div:before {
+  content: attr(data-n);
+  font: 10px monospace;
+  color: #877c69;
+  margin-right: 12px;
+}
+#rows button {
+  padding: 4px 3px;
+  font-size: clamp(16px, 1.48vw, 21px);
+}
+#rows button[aria-pressed="true"] {
+  background: var(--red);
+  color: white;
+}
+.off {
+  opacity: 0.48;
+}
+button:disabled {
+  cursor: default;
+}
+article {
+  position: sticky;
+  top: 24px;
+  transform: rotate(1.5deg);
+  background: linear-gradient(135deg, transparent 28px, #fffaf0 29px);
+  filter: drop-shadow(2px 15px 18px #583b241a);
+  padding: 10%;
+  text-align: center;
+  transition: 0.35s;
+}
+article:hover {
+  transform: rotate(0);
+}
+article:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, transparent 50%, #e2dac6 50%);
+}
+h2 {
+  font: italic 46px Georgia;
+  letter-spacing: -2px;
+  color: var(--red);
+  margin: 28px 0;
+}
+#print p {
+  margin: 0;
+  padding: 17px 0;
+  border-top: 1px dashed #d2cabb;
+  font: italic 26px Georgia;
+  background: linear-gradient(#64543409, transparent 30%);
+  animation: fold 0.45s;
+}
+#print small {
+  display: block;
+  min-height: 14px;
+  margin-top: 6px;
+  color: #966950;
+}
+#send {
+  background: var(--red);
+  color: white;
+}
+#send:hover:not(:disabled) {
+  background: #712513;
+  color: white;
+}
+#send:disabled {
+  opacity: 0.5;
+}
+#share {
+  text-decoration: underline;
+}
+#status {
+  overflow-wrap: anywhere;
+}
+dialog {
+  max-width: min(410px, 94vw);
+  border: none;
+  background: #fffaf0;
+  padding: 30px;
+}
+dialog::backdrop {
+  background: #25190988;
+}
+#dismiss {
+  float: right;
+}
+.working main {
+  pointer-events: none;
+}
+footer {
+  border-top: 1px solid #b3a992;
+}
+@keyframes fold {
+  from {
+    transform: perspective(500px) rotateX(-24deg);
+  }
+}
+@media (max-width: 800px) {
+  main {
+    display: block;
+    padding-top: 25px;
+  }
+  article {
+    margin: 32px 0;
+    transform: none;
+    padding: 24px;
+  }
+  header {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  header b {
+    width: 100%;
+  }
+  #wallet {
+    padding: 7px 10px;
+  }
+  #rows > div:before {
+    margin-right: 4px;
+  }
+  h1 {
+    font-size: 12vw;
+  }
+  img {
+    width: 31%;
+    top: 30px;
+  }
+  #rows button {
+    padding: 7px 3px;
+  }
+  .intro {
+    line-height: 1.4;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+footer {
+  flex-wrap: wrap;
+}

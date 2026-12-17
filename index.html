@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>VerseFold — A poem for two</title>
+  <header>
+    <b>◩ VerseFold</b><a href="?">New sheet +</a
+    ><button id="recent">Latest</button
+    ><button id="wallet">Connect wallet</button>
+  </header>
+  <main>
+    <section>
+      <img src="./bird.svg" alt="" width="200" /><small
+        >THE ERASURE CLUB　/　SHAKESPEARE</small
+      >
+      <h1>Leave a little<br /><i>unsaid.</i></h1>
+      <div id="source">
+        Sonnet
+        <input
+          type="number"
+          min="1"
+          max="154"
+          id="num"
+          value="18"
+          aria-label="Sonnet number"
+        /><button id="load">Load poem ↗</button>
+      </div>
+      <p class="intro">
+        Two writers, one sonnet. Erase words in turns to make a new poem.
+      </p>
+      <p id="hint"></p>
+      <div id="rows"></div>
+    </section>
+    <article>
+      <small id="edition">UNBOUND　 /　 A DUET</small>
+      <h2>Four folds</h2>
+      <div id="print"></div>
+      <p id="next"></p>
+      <button id="send">Sign first line</button
+      ><button id="share" hidden>Copy invitation</button>
+      <p id="status" role="status">
+        Keep 2–4 words in a line. Pass the page after each signature.
+      </p>
+      <button id="resume" hidden>Resume</button>
+    </article>
+  </main>
+  <footer>
+    <a id="contract" target="_blank">Studionet · 61999 ↗</a>　<a
+      id="original"
+      target="_blank"
+      >PoetryDB ↗</a
+    >　<a href="?sheet=1">Read edition № 1 ↗</a>
+  </footer>
+  <script type="module" src="./app.js"></script>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "versefold-genlayer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build --base=./",
+    "test": "python3 -m unittest discover -s tests",
+    "deploy": "node scripts/deploy.mjs",
+    "verify": "node scripts/verify.mjs",
+    "lint": "node scripts/lint-deployed.mjs"
+  },
+  "dependencies": {
+    "genlayer-js": "2.2.0",
+    "viem": "2.58.8"
+  },
+  "devDependencies": {
+    "vite": "8.4.0"
+  }
+}

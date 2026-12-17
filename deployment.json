@@ -1,0 +1,9 @@
+{
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sdk": "genlayer-js@2.2.0",
+  "address": "0x535d88248108040F5Cc8eF83C40A6EDE1aBEfA2B",
+  "transaction": "0xdefe1bed36a434a2434d5953739f526cc454f9590d8e8cc15c14a064dddc347a",
+  "sourceSha256": "753ece49187f67cb449d1944edf22328f34eea55feeeb8dc2d761992e31765cf",
+  "source": "contracts/versefold.py"
+}

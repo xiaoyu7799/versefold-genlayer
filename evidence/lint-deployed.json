@@ -1,0 +1,34 @@
+{
+  "address": "0x535d88248108040F5Cc8eF83C40A6EDE1aBEfA2B",
+  "chainId": 61999,
+  "localSource": "contracts/versefold.py",
+  "deploymentTransaction": "0xdefe1bed36a434a2434d5953739f526cc454f9590d8e8cc15c14a064dddc347a",
+  "deployedSourceSha256": "753ece49187f67cb449d1944edf22328f34eea55feeeb8dc2d761992e31765cf",
+  "localSourceSha256": "753ece49187f67cb449d1944edf22328f34eea55feeeb8dc2d761992e31765cf",
+  "sourceMatches": true,
+  "sdkDeclaration": "# { \"Depends\": \"py-genlayer:1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6\" }",
+  "command": "genvm-lint check <byte-for-byte deployed source> --json",
+  "tool": "genvm-lint, version 0.11.0",
+  "exitCode": 0,
+  "output": {
+    "ok": true,
+    "lint": {
+      "ok": true,
+      "passed": 3
+    },
+    "validate": {
+      "ok": true,
+      "contract": "VerseFold",
+      "methods": 4,
+      "view_methods": 2,
+      "write_methods": 2,
+      "ctor_params": 0,
+      "warnings": [
+        {
+          "code": "I200",
+          "msg": "py-genlayer: a newer runner is available (1zr6nqk597d97kg0dyxg0shhrykx5v02zjgnyrajapy4wlqvfvwh). See https://github.com/genlayerlabs/genvm/releases for changes."
+        }
+      ]
+    }
+  }
+}
